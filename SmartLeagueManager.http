@@ -1,0 +1,6 @@
+@SmartLeagueManager_HostAddress = http://localhost:5117
+
+GET {{SmartLeagueManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
