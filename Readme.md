@@ -49,7 +49,6 @@ To run this project locally, you will need:
    ```
 
 5. **Explore the API via Swagger:**
-   Once the application starts, check the console output for the listening port (e.g., `http://localhost:5117`) and open Swagger UI in your browser:
    ```text
-   http://localhost:<port>/swagger
+   http://localhost:5117/swagger
    ```
