@@ -25,5 +25,5 @@ To run this project locally, you will need:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/pakosiek/SmartLeagueManager.git]
+   git clone https://github.com/pakosiek/SmartLeagueManager.git
    cd SmartLeagueManager
